@@ -1,1 +1,7 @@
-![image](https://user-images.githubusercontent.com/67811880/163896978-c05a9e9d-9054-4f2c-a501-b8da55393344.png)
+## 요구사항 분석 - 스토리보드
+
+(추가 예정)
+
+## AGILE DEVELOPMENT
+
+<img src="https://user-images.githubusercontent.com/67811880/163896978-c05a9e9d-9054-4f2c-a501-b8da55393344.png" width=600>
