@@ -20,3 +20,7 @@
 
 <img width="838" alt="image" src="https://user-images.githubusercontent.com/67811880/164623888-552b9933-6825-490c-86ff-6036606a581d.png">
 
+
+## OAuth 2.0
+
+<img width="1319" alt="image" src="https://user-images.githubusercontent.com/67811880/165480314-1b3e07ae-c614-4515-940b-696f53f90e15.png">
