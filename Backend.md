@@ -23,4 +23,4 @@
 
 ## OAuth 2.0
 
-<img width="1319" alt="image" src="https://user-images.githubusercontent.com/67811880/165480314-1b3e07ae-c614-4515-940b-696f53f90e15.png">
+<img width="1333" alt="image" src="https://user-images.githubusercontent.com/67811880/165517643-37aa2bb3-c676-4c01-8163-5251969438ce.png">
