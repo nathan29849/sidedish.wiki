@@ -18,7 +18,7 @@
 
 [Link](https://app.diagrams.net/#G1ANuvzQMWy41ZH9GouMigg1YhTPaJ4OwM)
 
-<img width="838" alt="image" src="https://user-images.githubusercontent.com/67811880/164623888-552b9933-6825-490c-86ff-6036606a581d.png">
+<img width="1191" alt="image" src="https://user-images.githubusercontent.com/67811880/165899967-6d2170b0-b489-4eee-9682-41b8ff943f8c.png">
 
 
 ## OAuth 2.0
